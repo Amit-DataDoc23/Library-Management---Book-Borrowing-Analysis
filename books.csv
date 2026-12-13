@@ -1,0 +1,51 @@
+book_id,book_title,author,category,price
+1,The Guide,R K Narayan,Fiction,399
+2,Malgudi Days,R K Narayan,Fiction,350
+3,The White Tiger,Aravind Adiga,Fiction,450
+4,Five Point Someone,Chetan Bhagat,Fiction,299
+5,The Blue Umbrella,Ruskin Bond,Fiction,250
+6,The God of Small Things,Arundhati Roy,Fiction,550
+7,A Suitable Boy,Vikram Seth,Fiction,799
+8,The Palace of Illusions,Chitra Banerjee Divakaruni,Fiction,525
+9,The Namesake,Jhumpa Lahiri,Fiction,499
+10,Life of Pi,Yann Martel,Fiction,450
+11,Python Crash Course,Eric Matthes,Technology,899
+12,Learning SQL,Alan Beaulieu,Technology,950
+13,Clean Code,Robert C Martin,Technology,1099
+14,The Pragmatic Programmer,David Thomas,Technology,1199
+15,Head First Java,Kathy Sierra,Technology,999
+16,Automate the Boring Stuff with Python,Al Sweigart,Technology,850
+17,Data Science from Scratch,Joel Grus,Technology,1150
+18,SQL for Data Analysis,Cathy Tanimura,Technology,875
+19,Hands On Machine Learning,Aurelien Geron,Technology,1299
+20,Database Systems Concepts,Abraham Silberschatz,Technology,1400
+21,The Lean Startup,Eric Ries,Business,650
+22,Good to Great,Jim Collins,Business,599
+23,Zero to One,Peter Thiel,Business,550
+24,The Psychology of Money,Morgan Housel,Business,499
+25,Start With Why,Simon Sinek,Business,575
+26,Thinking Fast and Slow,Daniel Kahneman,Business,799
+27,Rich Dad Poor Dad,Robert Kiyosaki,Business,399
+28,The Intelligent Investor,Benjamin Graham,Business,899
+29,The Personal MBA,Josh Kaufman,Business,750
+30,Built to Last,Jim Collins,Business,699
+31,A Brief History of Time,Stephen Hawking,Science,499
+32,Cosmos,Carl Sagan,Science,799
+33,The Selfish Gene,Richard Dawkins,Science,699
+34,The Gene,Siddhartha Mukherjee,Science,999
+35,Astrophysics for People in a Hurry,Neil deGrasse Tyson,Science,499
+36,The Elegant Universe,Brian Greene,Science,650
+37,Sapiens,Yuval Noah Harari,History,799
+38,India After Gandhi,Ramachandra Guha,History,950
+39,The Discovery of India,Jawaharlal Nehru,History,650
+40,Guns Germs and Steel,Jared Diamond,History,850
+41,The Story of My Experiments with Truth,Mahatma Gandhi,History,450
+42,A Peoples History of the United States,Howard Zinn,History,899
+43,Atomic Habits,James Clear,Self Help,599
+44,Deep Work,Cal Newport,Self Help,525
+45,Think and Grow Rich,Napoleon Hill,Self Help,350
+46,The 7 Habits of Highly Effective People,Stephen Covey,Self Help,699
+47,Ikigai,Hector Garcia,Self Help,399
+48,The Power of Now,Eckhart Tolle,Self Help,450
+49,Mindset,Carol Dweck,Self Help,499
+50,The Power of Habit,Charles Duhigg,Self Help,525
